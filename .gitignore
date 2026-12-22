@@ -8,7 +8,8 @@ venv/
 
 # Downloaded datasets
 *.zip
-*.txt
+datatraining.txt
+datatest*.txt
 *.csv
 
 # OS & Editor
